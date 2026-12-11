@@ -1,4 +1,7 @@
-"""A very small, dependency-free illustration renderer for Midnight Gains."""
+"""A very small, dependency-free illustration renderer for Midnight Gains.
+
+The PNG output is deterministic, with identical bytes on every run.
+"""
 
 import math
 import os
